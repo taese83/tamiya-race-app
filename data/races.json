@@ -1275,6 +1275,15 @@
       "applyUrl": null,
       "applyButtonText": null
     },
+    "675": {
+      "wrId": "675",
+      "entranceFee": "종목당 10,000원씩 (별도의 경기장 이용료 없음 / 10:00 입장, 10:30~11:30 연습주행 / 계좌이체: 농협은행 302-8491-7600-61 이성원(브이엑스알))",
+      "registrationDeadline": "12월 15일(화) 13:00 ~ 18일(금) 20:00 마감 (접수 마감 후 참가비 환불은 불가합니다.)",
+      "registrationMethod": "12월 15일(화) 13:00 이후부터 입금순 접수 (입금 후 참가 종목과 참가자 이름을 전화 또는 문자로 연락)",
+      "inquiry": "031-295-8491 / 010-8491-7600 (평일 13:00 이후 연락 가능)*자세한 문의 사항은 타미야 수원VXR경기장에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": null
+    },
     "676": {
       "wrId": "676",
       "entranceFee": "종목당 10,000원씩",
@@ -1425,6 +1434,15 @@
       "registrationDeadline": "당일 현장 접수",
       "registrationMethod": "당일 현장 접수",
       "inquiry": "010-9751-0142*자세한 문의 사항은 타미야 광복점에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": null
+    },
+    "698": {
+      "wrId": "698",
+      "entranceFee": "종목당 10,000원씩 (매장 오픈 10:30)",
+      "registrationDeadline": "12월 14일(월) 14:00 ~ 18일(금) 18:00 마감",
+      "registrationMethod": "문자 접수 후 입금 선착순 (문자 접수: 010-9751-0142 / 계좌이체: 농협 356-0301-5621-13 임은옥)",
+      "inquiry": "010-9751-0142*자세한 문의 사항은 타미야 부산경기장에 전화주세요.",
       "applyUrl": null,
       "applyButtonText": null
     },
@@ -1617,6 +1635,15 @@
       "applyUrl": null,
       "applyButtonText": "접수하기"
     },
+    "728": {
+      "wrId": "728",
+      "entranceFee": "종목당 10,000원씩 (계좌이체: 카카오뱅크 3333-13-1152482 오석남)",
+      "registrationDeadline": "12월 8일(화) 11:00 ~ 11일(금) 18:00 마감",
+      "registrationMethod": "문자 접수 (※ 접수 마감 후 참가비 환불은 불가합니다. / 대회 코스는 화요일 설치 후 공개합니다.)",
+      "inquiry": "010-3020-8464*자세한 문의 사항은 타미야 인천SN미니카경기장에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": null
+    },
     "729": {
       "wrId": "729",
       "entranceFee": "종목당 10,000원씩 (계좌이체: 카카오뱅크 3333-13-1152482 오석남)",
@@ -1700,5 +1727,5 @@
     }
   },
   "count": 101,
-  "cachedAt": "2026-12-08T03:59:39.105Z"
+  "cachedAt": "2026-12-09T01:09:44.151Z"
 }
