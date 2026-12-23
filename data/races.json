@@ -1079,37 +1079,499 @@
       "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=676"
     },
     {
-      "id": "675-7dd9a082",
-      "wrId": "675",
-      "title": "TMAC 예선",
+      "id": "740-770e6b15",
+      "wrId": "740",
+      "title": "스테이션 챌린지",
       "venue": "수원VXR경기장",
-      "date": "2026.12.20",
-      "time": "11:30",
-      "category": "OPEN 클래스",
-      "note": "선착순 80명",
-      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=675"
+      "date": "2027.01.31",
+      "time": "13:00",
+      "category": "M2B 클래스",
+      "note": "선착순 70명",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=740"
     },
     {
-      "id": "698-dd03f415",
+      "id": "740-c7b45ebf",
+      "wrId": "740",
+      "title": "스테이션 챌린지",
+      "venue": "수원VXR경기장",
+      "date": "2027.01.31",
+      "time": "15:00",
+      "category": "M2 클래스",
+      "note": "선착순 70명",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=740"
+    },
+    {
+      "id": "741-a4ac32fc",
+      "wrId": "741",
+      "title": "스테이션 챌린지",
+      "venue": "수원VXR경기장",
+      "date": "2027.01.31",
+      "time": "11:00",
+      "category": "M.SPEED 클래스",
+      "note": "선착순 70명",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=741"
+    },
+    {
+      "id": "751-a403ca20",
+      "wrId": "751",
+      "title": "스테이션 챌린지",
+      "venue": "홍대점",
+      "date": "2027.01.31",
+      "time": "13:00",
+      "category": "OPEN 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=751"
+    },
+    {
+      "id": "757-8ccf6840",
+      "wrId": "757",
+      "title": "스테이션 챌린지",
+      "venue": "센텀시티점",
+      "date": "2027.01.31",
+      "time": "14:00",
+      "category": "M2B 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=757"
+    },
+    {
+      "id": "768-b29a7929",
+      "wrId": "768",
+      "title": "스테이션 챌린지",
+      "venue": "양재본점",
+      "date": "2027.01.31",
+      "time": "13:00",
+      "category": "OPEN 클래스",
+      "note": "선착순 20명",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=768"
+    },
+    {
+      "id": "768-a51f2c64",
+      "wrId": "768",
+      "title": "스테이션 챌린지",
+      "venue": "양재본점",
+      "date": "2027.01.31",
+      "time": "15:00",
+      "category": "OPEN 클래스 팀전",
+      "note": "선착순 10팀(2인 1조)",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=768"
+    },
+    {
+      "id": "698-f172f8d0",
       "wrId": "698",
       "title": "TMAC 예선",
       "venue": "부산경기장",
-      "date": "2026.12.19",
+      "date": "2027.01.30",
       "time": "11:00",
       "category": "OPEN 클래스",
       "note": "선착순 45명",
       "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=698"
     },
     {
-      "id": "728-80c752e4",
+      "id": "743-7716438f",
+      "wrId": "743",
+      "title": "스테이션 챌린지",
+      "venue": "김해놀방",
+      "date": "2027.01.24",
+      "time": "14:00",
+      "category": "M2B 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=743"
+    },
+    {
+      "id": "743-0ecf4803",
+      "wrId": "743",
+      "title": "스테이션 챌린지",
+      "venue": "김해놀방",
+      "date": "2027.01.24",
+      "time": "16:00",
+      "category": "M2 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=743"
+    },
+    {
+      "id": "754-704c09df",
+      "wrId": "754",
+      "title": "스테이션 챌린지",
+      "venue": "마리오점",
+      "date": "2027.01.24",
+      "time": "16:00",
+      "category": "OPEN 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=754"
+    },
+    {
+      "id": "756-5af3278f",
+      "wrId": "756",
+      "title": "스테이션 챌린지",
+      "venue": "센텀시티점",
+      "date": "2027.01.24",
+      "time": "14:00",
+      "category": "M2 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=756"
+    },
+    {
+      "id": "767-da8b5672",
+      "wrId": "767",
+      "title": "스테이션 챌린지",
+      "venue": "양재본점",
+      "date": "2027.01.24",
+      "time": "13:00",
+      "category": "M2 클래스",
+      "note": "선착순 20명",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=767"
+    },
+    {
+      "id": "767-ce06497f",
+      "wrId": "767",
+      "title": "스테이션 챌린지",
+      "venue": "양재본점",
+      "date": "2027.01.24",
+      "time": "15:00",
+      "category": "M2 클래스 팀전",
+      "note": "선착순 10팀(2인 1조)",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=767"
+    },
+    {
+      "id": "738-52247fc6",
+      "wrId": "738",
+      "title": "스테이션 챌린지",
+      "venue": "인천SN미니카경기장",
+      "date": "2027.01.23",
+      "time": "13:00",
+      "category": "M2B 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=738"
+    },
+    {
+      "id": "738-ffcb8e39",
+      "wrId": "738",
+      "title": "스테이션 챌린지",
+      "venue": "인천SN미니카경기장",
+      "date": "2027.01.23",
+      "time": "15:00",
+      "category": "M2 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=738"
+    },
+    {
+      "id": "738-e9864439",
+      "wrId": "738",
+      "title": "스테이션 챌린지",
+      "venue": "인천SN미니카경기장",
+      "date": "2027.01.23",
+      "time": "17:00",
+      "category": "OPEN 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=738"
+    },
+    {
+      "id": "739-1290fd6c",
+      "wrId": "739",
+      "title": "스테이션 챌린지",
+      "venue": "수원VXR경기장",
+      "date": "2027.01.23",
+      "time": "21:00",
+      "category": "OPEN 클래스",
+      "note": "선착순 50명",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=739"
+    },
+    {
+      "id": "760-584243c8",
+      "wrId": "760",
+      "title": "스테이션 챌린지",
+      "venue": "광복점",
+      "date": "2027.01.23",
+      "time": "15:00",
+      "category": "OPEN 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=760"
+    },
+    {
+      "id": "763-bd5d9ec8",
+      "wrId": "763",
+      "title": "스테이션 챌린지",
+      "venue": "부산챔피언서킷",
+      "date": "2027.01.23",
+      "time": "21:00",
+      "category": "OPEN 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=763"
+    },
+    {
+      "id": "745-fa33a02c",
+      "wrId": "745",
+      "title": "스테이션 챌린지",
+      "venue": "분당샤프트경기장",
+      "date": "2027.01.17",
+      "time": "16:00",
+      "category": "M2B 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=745"
+    },
+    {
+      "id": "745-a519cda7",
+      "wrId": "745",
+      "title": "스테이션 챌린지",
+      "venue": "분당샤프트경기장",
+      "date": "2027.01.17",
+      "time": "18:00",
+      "category": "M2 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=745"
+    },
+    {
+      "id": "753-2080ad95",
+      "wrId": "753",
+      "title": "스테이션 챌린지",
+      "venue": "마리오점",
+      "date": "2027.01.17",
+      "time": "16:00",
+      "category": "M2 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=753"
+    },
+    {
+      "id": "755-82b5da41",
+      "wrId": "755",
+      "title": "스테이션 챌린지",
+      "venue": "센텀시티점",
+      "date": "2027.01.17",
+      "time": "14:00",
+      "category": "OPEN 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=755"
+    },
+    {
+      "id": "765-90148f70",
+      "wrId": "765",
+      "title": "스테이션 챌린지",
+      "venue": "삼정타워점",
+      "date": "2027.01.17",
+      "time": "18:30",
+      "category": "M2B 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=765"
+    },
+    {
+      "id": "766-5b167224",
+      "wrId": "766",
+      "title": "스테이션 챌린지",
+      "venue": "양재본점",
+      "date": "2027.01.17",
+      "time": "13:00",
+      "category": "M2B 클래스",
+      "note": "선착순 20명",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=766"
+    },
+    {
+      "id": "766-f66d9806",
+      "wrId": "766",
+      "title": "스테이션 챌린지",
+      "venue": "양재본점",
+      "date": "2027.01.17",
+      "time": "15:00",
+      "category": "M2B 클래스 팀전",
+      "note": "선착순 10팀(2인 1조)",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=766"
+    },
+    {
+      "id": "675-336f5faf",
+      "wrId": "675",
+      "title": "TMAC 예선",
+      "venue": "수원VXR경기장",
+      "date": "2027.01.17",
+      "time": "11:30",
+      "category": "OPEN 클래스",
+      "note": "선착순 80명",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=675"
+    },
+    {
+      "id": "744-155d326a",
+      "wrId": "744",
+      "title": "스테이션 챌린지",
+      "venue": "분당샤프트경기장",
+      "date": "2027.01.16",
+      "time": "18:00",
+      "category": "OPEN 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=744"
+    },
+    {
+      "id": "748-0884b796",
+      "wrId": "748",
+      "title": "스테이션 챌린지",
+      "venue": "부산경기장",
+      "date": "2027.01.16",
+      "time": "15:00",
+      "category": "OPEN 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=748"
+    },
+    {
+      "id": "762-8776d73a",
+      "wrId": "762",
+      "title": "스테이션 챌린지",
+      "venue": "부산챔피언서킷",
+      "date": "2027.01.16",
+      "time": "17:00",
+      "category": "M2B 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=762"
+    },
+    {
+      "id": "728-f3926e4c",
       "wrId": "728",
       "title": "TMAC 예선",
       "venue": "인천SN미니카경기장",
-      "date": "2026.12.13",
+      "date": "2027.01.16",
       "time": "19:00",
       "category": "OPEN 클래스",
-      "note": "선착순 40명",
+      "note": "",
       "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=728"
+    },
+    {
+      "id": "742-c6493b92",
+      "wrId": "742",
+      "title": "스테이션 챌린지",
+      "venue": "김해놀방",
+      "date": "2027.01.10",
+      "time": "15:00",
+      "category": "OPEN 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=742"
+    },
+    {
+      "id": "749-7e9b6e60",
+      "wrId": "749",
+      "title": "스테이션 챌린지",
+      "venue": "서울빅박스경기장",
+      "date": "2027.01.10",
+      "time": "15:00",
+      "category": "M2B 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=749"
+    },
+    {
+      "id": "749-eea792c2",
+      "wrId": "749",
+      "title": "스테이션 챌린지",
+      "venue": "서울빅박스경기장",
+      "date": "2027.01.10",
+      "time": "17:00",
+      "category": "M2 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=749"
+    },
+    {
+      "id": "749-d328d427",
+      "wrId": "749",
+      "title": "스테이션 챌린지",
+      "venue": "서울빅박스경기장",
+      "date": "2027.01.10",
+      "time": "19:00",
+      "category": "OPEN 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=749"
+    },
+    {
+      "id": "750-71356791",
+      "wrId": "750",
+      "title": "스테이션 챌린지",
+      "venue": "홍대점",
+      "date": "2027.01.10",
+      "time": "13:00",
+      "category": "M2 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=750"
+    },
+    {
+      "id": "750-a2c7cb77",
+      "wrId": "750",
+      "title": "스테이션 챌린지",
+      "venue": "홍대점",
+      "date": "2027.01.10",
+      "time": "14:30",
+      "category": "M2B 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=750"
+    },
+    {
+      "id": "752-84c0f92f",
+      "wrId": "752",
+      "title": "스테이션 챌린지",
+      "venue": "마리오점",
+      "date": "2027.01.10",
+      "time": "16:00",
+      "category": "M2B 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=752"
+    },
+    {
+      "id": "759-40b74049",
+      "wrId": "759",
+      "title": "스테이션 챌린지",
+      "venue": "광복점",
+      "date": "2027.01.10",
+      "time": "15:00",
+      "category": "M2 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=759"
+    },
+    {
+      "id": "764-cbb97f10",
+      "wrId": "764",
+      "title": "스테이션 챌린지",
+      "venue": "삼정타워점",
+      "date": "2027.01.10",
+      "time": "18:30",
+      "category": "M2 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=764"
+    },
+    {
+      "id": "747-ecaf82d3",
+      "wrId": "747",
+      "title": "스테이션 챌린지",
+      "venue": "부산경기장",
+      "date": "2027.01.09",
+      "time": "15:00",
+      "category": "M2 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=747"
+    },
+    {
+      "id": "758-8f003d79",
+      "wrId": "758",
+      "title": "스테이션 챌린지",
+      "venue": "광복점",
+      "date": "2027.01.03",
+      "time": "15:00",
+      "category": "M2B 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=758"
+    },
+    {
+      "id": "746-2b1c8b0e",
+      "wrId": "746",
+      "title": "스테이션 챌린지",
+      "venue": "부산경기장",
+      "date": "2027.01.02",
+      "time": "15:00",
+      "category": "M2B 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=746"
+    },
+    {
+      "id": "761-d98d6c21",
+      "wrId": "761",
+      "title": "스테이션 챌린지",
+      "venue": "부산챔피언서킷",
+      "date": "2027.01.02",
+      "time": "21:00",
+      "category": "M2 클래스",
+      "note": "",
+      "detailUrl": "https://tamiya.co.kr/bbs/board.php?bo_table=club_race&wr_id=761"
     }
   ],
   "details": {
@@ -1278,8 +1740,8 @@
     "675": {
       "wrId": "675",
       "entranceFee": "종목당 10,000원씩 (별도의 경기장 이용료 없음 / 10:00 입장, 10:30~11:30 연습주행 / 계좌이체: 농협은행 302-8491-7600-61 이성원(브이엑스알))",
-      "registrationDeadline": "12월 15일(화) 13:00 ~ 18일(금) 20:00 마감 (접수 마감 후 참가비 환불은 불가합니다.)",
-      "registrationMethod": "12월 15일(화) 13:00 이후부터 입금순 접수 (입금 후 참가 종목과 참가자 이름을 전화 또는 문자로 연락)",
+      "registrationDeadline": "1월 12일(화) 13:00 ~ 15일(금) 20:00 마감 (접수 마감 후 참가비 환불은 불가합니다.)",
+      "registrationMethod": "1월 12일(화) 13:00 이후부터 입금순 접수 (입금 후 참가 종목과 참가자 이름을 전화 또는 문자로 연락)",
       "inquiry": "031-295-8491 / 010-8491-7600 (평일 13:00 이후 연락 가능)*자세한 문의 사항은 타미야 수원VXR경기장에 전화주세요.",
       "applyUrl": null,
       "applyButtonText": null
@@ -1440,7 +1902,7 @@
     "698": {
       "wrId": "698",
       "entranceFee": "종목당 10,000원씩 (매장 오픈 10:30)",
-      "registrationDeadline": "12월 14일(월) 14:00 ~ 18일(금) 18:00 마감",
+      "registrationDeadline": "1월 25일(월) 14:00 ~ 29일(금) 18:00 마감",
       "registrationMethod": "문자 접수 후 입금 선착순 (문자 접수: 010-9751-0142 / 계좌이체: 농협 356-0301-5621-13 임은옥)",
       "inquiry": "010-9751-0142*자세한 문의 사항은 타미야 부산경기장에 전화주세요.",
       "applyUrl": null,
@@ -1638,8 +2100,8 @@
     "728": {
       "wrId": "728",
       "entranceFee": "종목당 10,000원씩 (계좌이체: 카카오뱅크 3333-13-1152482 오석남)",
-      "registrationDeadline": "12월 8일(화) 11:00 ~ 11일(금) 18:00 마감",
-      "registrationMethod": "문자 접수 (※ 접수 마감 후 참가비 환불은 불가합니다. / 대회 코스는 화요일 설치 후 공개합니다.)",
+      "registrationDeadline": "1월 8일(금) 10:00 ~ 15일(금) 17:00 마감",
+      "registrationMethod": "문자 접수 (※ 인원 제한 없습니다.)",
       "inquiry": "010-3020-8464*자세한 문의 사항은 타미야 인천SN미니카경기장에 전화주세요.",
       "applyUrl": null,
       "applyButtonText": null
@@ -1724,8 +2186,287 @@
       "inquiry": "010-9751-0142*자세한 문의 사항은 타미야 광복점에 전화주세요.",
       "applyUrl": null,
       "applyButtonText": null
+    },
+    "738": {
+      "wrId": "738",
+      "entranceFee": "종목당 10,000원씩 (계좌이체: 카카오뱅크 3333-13-1152482 오석남)",
+      "registrationDeadline": "1월 11일(월) ~ 23일(토)까지 접수 가능(연습 주행 시간 외 경기장 이용료 별도)",
+      "registrationMethod": "문자 접수",
+      "inquiry": "010-3020-8464*자세한 문의 사항은 타미야 인천SN미니카경기장에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": null
+    },
+    "739": {
+      "wrId": "739",
+      "entranceFee": "종목당 10,000원씩 (경기장 이용료 별도 / 대회 참가자는 19:00부터 입장 시 별도의 경기장 이용료 없음 / 대회 미참가 손님은 19:30 이후 트랙 이용 불가 / 계좌이체: 농협은행 302-8491-7600-61 이성원(브이엑스알))",
+      "registrationDeadline": "1월 5일(화) 13:00 ~ 22일(금) 경기장 마감 시 마감",
+      "registrationMethod": "방문 / 전화(031-295-8491) 또는 문자(010-8491-7600) 접수 (13:00 ~ 00:00 연락 가능)",
+      "inquiry": "031-295-8491 / 010-8491-7600 (13:00 ~ 00:00 연락 가능)*자세한 문의 사항은 타미야 수원VXR경기장에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": null
+    },
+    "740": {
+      "wrId": "740",
+      "entranceFee": "종목당 10,000원씩 (별도의 경기장 이용료 없음 / 계좌이체: 농협은행 302-8491-7600-61 이성원(브이엑스알))",
+      "registrationDeadline": "1월 5일(화) 13:00 ~ 30일(토) 20:00 경기장 마감 시 마감 (접수 마감 후 참가비 환불은 불가합니다.)",
+      "registrationMethod": "방문 / 전화(031-295-8491) 또는 문자(010-8491-7600) 접수 (13:00 ~ 00:00 연락 가능)",
+      "inquiry": "031-295-8491 / 010-8491-7600 (평일 13:00 이후 연락 가능)*자세한 문의 사항은 타미야 수원VXR경기장에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": null
+    },
+    "741": {
+      "wrId": "741",
+      "entranceFee": "종목당 10,000원씩 (별도의 경기장 이용료 없음 / 계좌이체: 농협은행 302-8491-7600-61 이성원(브이엑스알))",
+      "registrationDeadline": "1월 5일(화) 13:00 ~ 30일(토) 20:00 경기장 마감 시 마감 (접수 마감 후 참가비 환불은 불가합니다.)",
+      "registrationMethod": "방문 / 전화(031-295-8491) 또는 문자(010-8491-7600) 접수 (13:00 ~ 00:00 연락 가능)",
+      "inquiry": "031-295-8491 / 010-8491-7600 (평일 13:00 이후 연락 가능)*자세한 문의 사항은 타미야 수원VXR경기장에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": null
+    },
+    "742": {
+      "wrId": "742",
+      "entranceFee": "종목당 10,000원씩",
+      "registrationDeadline": "현장 접수",
+      "registrationMethod": "현장 접수",
+      "inquiry": "010-3852-5465*자세한 문의 사항은 타미야 김해놀방에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": null
+    },
+    "743": {
+      "wrId": "743",
+      "entranceFee": "종목당 10,000원씩",
+      "registrationDeadline": "현장 접수",
+      "registrationMethod": "현장 접수",
+      "inquiry": "010-3852-5465*자세한 문의 사항은 타미야 김해놀방에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": null
+    },
+    "744": {
+      "wrId": "744",
+      "entranceFee": "종목당 10,000원(이용료 별도 / 경기장에 직접 문의)",
+      "registrationDeadline": "현장 접수",
+      "registrationMethod": "현장 접수",
+      "inquiry": "010-6372-7111*자세한 문의 사항은 타미야 분당샤프트경기장에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": null
+    },
+    "745": {
+      "wrId": "745",
+      "entranceFee": "종목당 10,000원(이용료 별도 / 경기장에 직접 문의)",
+      "registrationDeadline": "현장 접수",
+      "registrationMethod": "현장 접수",
+      "inquiry": "010-6372-7111*자세한 문의 사항은 타미야 분당샤프트경기장에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": null
+    },
+    "746": {
+      "wrId": "746",
+      "entranceFee": "종목당 10,000원씩",
+      "registrationDeadline": "당일 현장 접수",
+      "registrationMethod": "당일 현장 접수",
+      "inquiry": "010-9751-0142*자세한 문의 사항은 타미야 부산경기장에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": null
+    },
+    "747": {
+      "wrId": "747",
+      "entranceFee": "종목당 10,000원씩",
+      "registrationDeadline": "당일 현장 접수",
+      "registrationMethod": "당일 현장 접수",
+      "inquiry": "010-9751-0142*자세한 문의 사항은 타미야 부산경기장에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": null
+    },
+    "748": {
+      "wrId": "748",
+      "entranceFee": "종목당 10,000원씩",
+      "registrationDeadline": "당일 현장 접수",
+      "registrationMethod": "당일 현장 접수",
+      "inquiry": "010-9751-0142*자세한 문의 사항은 타미야 부산경기장에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": null
+    },
+    "749": {
+      "wrId": "749",
+      "entranceFee": "종목당 10,000원(경기장 입장료 별도 / 지점에 직접 문의)",
+      "registrationDeadline": "현장 접수",
+      "registrationMethod": "현장 접수(※당일 참가비 환불은 불가합니다.)",
+      "inquiry": "010-2564-8278*자세한 문의 사항은 타미야 서울빅박스경기장에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": null
+    },
+    "750": {
+      "wrId": "750",
+      "entranceFee": "종목당 5,000원씩",
+      "registrationDeadline": "레이스 시작 전까지",
+      "registrationMethod": "당일 현장 접수",
+      "inquiry": "02-362-2214*자세한 문의 사항은 타미야 홍대점에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": null
+    },
+    "751": {
+      "wrId": "751",
+      "entranceFee": "종목당 5,000원씩",
+      "registrationDeadline": "레이스 시작 전까지",
+      "registrationMethod": "당일 현장 접수",
+      "inquiry": "02-362-2214*자세한 문의 사항은 타미야 홍대점에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": null
+    },
+    "752": {
+      "wrId": "752",
+      "entranceFee": "종목당 5,000원씩",
+      "registrationDeadline": "당일 현장 접수",
+      "registrationMethod": "당일 현장 접수",
+      "inquiry": "0507-1428-0532*자세한 문의 사항은 타미야 마리오점에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": null
+    },
+    "753": {
+      "wrId": "753",
+      "entranceFee": "종목당 5,000원씩",
+      "registrationDeadline": "당일 현장 접수",
+      "registrationMethod": "당일 현장 접수",
+      "inquiry": "0507-1428-0532*자세한 문의 사항은 타미야 마리오점에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": null
+    },
+    "754": {
+      "wrId": "754",
+      "entranceFee": "종목당 5,000원씩",
+      "registrationDeadline": "당일 현장 접수",
+      "registrationMethod": "당일 현장 접수",
+      "inquiry": "0507-1428-0532*자세한 문의 사항은 타미야 마리오점에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": null
+    },
+    "755": {
+      "wrId": "755",
+      "entranceFee": "종목당 5,000원씩",
+      "registrationDeadline": "당일 현장 접수",
+      "registrationMethod": "당일 현장 접수",
+      "inquiry": "010-3599-4744*자세한 문의 사항은 타미야 센텀시티점에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": null
+    },
+    "756": {
+      "wrId": "756",
+      "entranceFee": "종목당 5,000원씩",
+      "registrationDeadline": "당일 현장 접수",
+      "registrationMethod": "당일 현장 접수",
+      "inquiry": "010-3599-4744*자세한 문의 사항은 타미야 센텀시티점에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": null
+    },
+    "757": {
+      "wrId": "757",
+      "entranceFee": "종목당 5,000원씩",
+      "registrationDeadline": "당일 현장 접수",
+      "registrationMethod": "당일 현장 접수",
+      "inquiry": "010-3599-4744*자세한 문의 사항은 타미야 센텀시티점에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": null
+    },
+    "758": {
+      "wrId": "758",
+      "entranceFee": "종목당 5,000원씩",
+      "registrationDeadline": "당일 현장 접수",
+      "registrationMethod": "당일 현장 접수",
+      "inquiry": "010-9751-0142*자세한 문의 사항은 타미야 광복점에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": null
+    },
+    "759": {
+      "wrId": "759",
+      "entranceFee": "종목당 5,000원씩",
+      "registrationDeadline": "당일 현장 접수",
+      "registrationMethod": "당일 현장 접수",
+      "inquiry": "010-9751-0142*자세한 문의 사항은 타미야 광복점에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": null
+    },
+    "760": {
+      "wrId": "760",
+      "entranceFee": "종목당 5,000원씩",
+      "registrationDeadline": "당일 현장 접수",
+      "registrationMethod": "당일 현장 접수",
+      "inquiry": "010-9751-0142*자세한 문의 사항은 타미야 광복점에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": null
+    },
+    "761": {
+      "wrId": "761",
+      "entranceFee": "종목당 10,000원씩",
+      "registrationDeadline": "당일 현장 접수",
+      "registrationMethod": "당일 현장 접수",
+      "inquiry": "1544-1391 (평일 13:00~20:00)*자세한 문의 사항은 타미야 부산챔피언서킷에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": null
+    },
+    "762": {
+      "wrId": "762",
+      "entranceFee": "종목당 10,000원씩",
+      "registrationDeadline": "당일 현장 접수",
+      "registrationMethod": "당일 현장 접수",
+      "inquiry": "1544-1391 (평일 13:00~20:00)*자세한 문의 사항은 타미야 부산챔피언서킷에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": null
+    },
+    "763": {
+      "wrId": "763",
+      "entranceFee": "종목당 10,000원씩",
+      "registrationDeadline": "당일 현장 접수",
+      "registrationMethod": "당일 현장 접수",
+      "inquiry": "1544-1391 (평일 13:00~20:00)*자세한 문의 사항은 타미야 부산챔피언서킷에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": null
+    },
+    "764": {
+      "wrId": "764",
+      "entranceFee": "종목당 10,000원씩",
+      "registrationDeadline": "당일현장접수",
+      "registrationMethod": "당일현장접수",
+      "inquiry": "1544-1391(평일 11:00~20:00)*자세한 문의 사항은 타미야 삼정타워점에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": null
+    },
+    "765": {
+      "wrId": "765",
+      "entranceFee": "종목당 10,000원씩",
+      "registrationDeadline": "당일현장접수",
+      "registrationMethod": "당일현장접수",
+      "inquiry": "1544-1391(평일 11:00~20:00)*자세한 문의 사항은 타미야 삼정타워점에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": null
+    },
+    "766": {
+      "wrId": "766",
+      "entranceFee": "참가 확정 연락을 받은 분만 입금 (종목당 5,000원, 팀전은 1팀 5,000원 / 계좌이체: 우리은행 1005-803-756392)",
+      "registrationDeadline": "1월 11일(월) 13:00~20:00 마감 (참가 제한 인원 두 배 이상 초과 신청 시 조기 마감될 수 있음)",
+      "registrationMethod": "아래 '접수하기' 버튼을 눌러서 온라인 접수 (방문 또는 전화 접수 불가 / 1인씩 개별 접수 / 팀전은 팀장이 대표로 신청(팀명과 팀원 이름, 연락처 정확히 기재))",
+      "inquiry": "02-2135-3113*자세한 문의 사항은 타미야 양재본점에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": "접수하기"
+    },
+    "767": {
+      "wrId": "767",
+      "entranceFee": "참가 확정 연락을 받은 분만 입금 (종목당 5,000원, 팀전은 1팀 5,000원 / 계좌이체: 우리은행 1005-803-756392)",
+      "registrationDeadline": "1월 18일(월) 13:00~20:00 마감 (참가 제한 인원 두 배 이상 초과 신청 시 조기 마감될 수 있음)",
+      "registrationMethod": "아래 '접수하기' 버튼을 눌러서 온라인 접수 (방문 또는 전화 접수 불가 / 1인씩 개별 접수 / 팀전은 팀장이 대표로 신청(팀명과 팀원 이름, 연락처 정확히 기재))",
+      "inquiry": "02-2135-3113*자세한 문의 사항은 타미야 양재본점에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": "접수하기"
+    },
+    "768": {
+      "wrId": "768",
+      "entranceFee": "참가 확정 연락을 받은 분만 입금 (종목당 5,000원, 팀전은 1팀 5,000원 / 계좌이체: 우리은행 1005-803-756392)",
+      "registrationDeadline": "1월 25일(월) 13:00~20:00 마감 (참가 제한 인원 두 배 이상 초과 신청 시 조기 마감될 수 있음)",
+      "registrationMethod": "아래 '접수하기' 버튼을 눌러서 온라인 접수 (방문 또는 전화 접수 불가 / 1인씩 개별 접수 / 팀전은 팀장이 대표로 신청(팀명과 팀원 이름, 연락처 정확히 기재))",
+      "inquiry": "02-2135-3113*자세한 문의 사항은 타미야 양재본점에 전화주세요.",
+      "applyUrl": null,
+      "applyButtonText": "접수하기"
     }
   },
-  "count": 101,
-  "cachedAt": "2026-12-22T20:41:14.110Z"
+  "count": 143,
+  "cachedAt": "2026-12-23T13:13:05.506Z"
 }
